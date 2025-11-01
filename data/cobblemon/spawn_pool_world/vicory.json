@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "vicory",
+      "pokemon": "vicory",
+      "type": "pokemon",
+      "presets": [],
+      "context": "grounded",
+      "bucket": "rare",
+      "level": "16-35",
+      "weight": 5.0,
+      "condition": {
+        "canSeeSky": true,
+        "isDay": true,
+        "raining": false,
+        "biomes": [
+          "#minecraft:desert",
+          "#cobblemon:desert"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "vicory",
+  "nationalPokedexNumber":2003,
+  "pokedex": [
+  "cobblemon.species.vicory.desc1",
+  "cobblemon.species.vicory.desc2"
+  ],
+  "primaryType": "fire",
+"baseStats": {
+    "hp": 65,
+    "attack": 75,
+    "defence": 55,
+    "special_attack": 95,
+    "special_defence": 70,
+    "speed": 85
+  },
+  "catchRate": 5,
+  "maleRatio": 0.5,
+  "baseExperienceYield": 200,
+  "experienceGroup": "medium_fast",
+  "labels": ["custom"],
+    "moves": [
+    "egg:disable",
+    "5:tackle",
+    "5:ember",
+    "tm:swordsdance",
+    "16:firepunch",
+    "26:flamethrower",
+    "19:willowisp",
+    "35:firefang"
+  ],
+ "abilities": [
+    "blaze",
+    "h:speedboost"
+  ],
+  "height": 9,
+  "weight": 60,
+  "shoulderMountable": false,
+  "eggCycles": 50,
+  "eggGroups": [
+    "Field"
+  ],
+  "baseFriendship": 35,
+  "evYield": {
+    "hp": 4,
+    "special_defence": 2
+  },
+  "baseScale": 1.5,
+  "hitbox": {
+    "width": 0.9,
+    "height": 1.4,
+    "fixed": false
+  },
+  "drops": {
+    "amount": "4",
+    "entries": [
+      {
+        "item": "minecraft:blaze_rod",
+        "quantityRange": "3-4",
+        "percentage": 50
+      }
+    ]
+  },
+  "behaviour": {
+    "moving": {
+      "canLook": true,
+      "fly": {
+        "canFly": true
+      },
+      "swim": {
+        "swimSpeed": 0.2,
+        "canSwimInWater": false,
+        "canBreatheUnderwater": false
+      }
+    }
+  }
+}

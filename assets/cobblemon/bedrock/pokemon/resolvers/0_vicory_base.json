@@ -1,0 +1,19 @@
+{
+  "species": "cobblemon:vicory",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:vicory",
+      "model": "cobblemon:vicory.geo",
+      "texture": "cobblemon:textures/pokemon/005_vicory/vicory.png",
+      "layers": []
+    },
+    {
+      "aspects": [ "shiny" ],
+      "texture": "cobblemon:textures/pokemon/005_vicory/vicory_shiny.png"
+    }
+   
+    
+  ]
+}
