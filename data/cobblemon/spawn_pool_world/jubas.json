@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "jubas",
+      "pokemon": "jubas",
+      "type": "pokemon",
+      "presets": [],
+      "context": "grounded",
+      "bucket": "rare",
+      "level": "1-15",
+      "weight": 10.0,
+      "condition": {
+        "canSeeSky": true,
+        "isDay": true,
+        "raining": false,
+        "biomes": [
+          "#minecraft:is_taiga",
+          "#cobblemon:is_taiga"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "species": "cobblemon:jubas",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:jubas",
+      "model": "cobblemon:jubas.geo",
+      "texture": "cobblemon:textures/pokemon/001_jubas/jubas.png",
+      "layers": []
+    },
+    {
+      "aspects": [ "shiny" ],
+      "texture": "cobblemon:textures/pokemon/001_jubas/jubas_shiny.png"
+    }
+   
+    
+  ]
+}

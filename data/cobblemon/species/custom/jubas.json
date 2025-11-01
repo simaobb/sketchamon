@@ -1,0 +1,92 @@
+{
+  "name": "jubas",
+  "nationalPokedexNumber":2000,
+  "pokedex": [
+  "cobblemon.species.jubas.desc1",
+  "cobblemon.species.jubas.desc2"
+  ],
+  "primaryType": "grass",
+"baseStats": {
+    "hp": 60,
+    "attack": 65,
+    "defence": 55,
+    "special_attack": 75,
+    "special_defence": 50,
+    "speed": 45
+  },
+  "catchRate": 10,
+  "maleRatio": 0.5,
+  "baseExperienceYield": 200,
+  "experienceGroup": "medium_fast",
+  "labels": ["custom"],
+    "moves": [
+    "egg:disable",
+    "5:tackle",
+    "5:leafstorm",
+    "tm:calmmind",
+    "16:gigadrain"
+  ],
+ "abilities": [
+    "overgrow",
+    "h:grassysurge"
+  ],
+  "height": 9,
+  "weight": 60,
+  "shoulderMountable": true,
+  "eggCycles": 50,
+  "eggGroups": [
+    "Field"
+  ],
+  "baseFriendship": 35,
+  "evYield": {
+    "attack": 2,
+    "special_attack": 1
+  },
+
+  "evolutions":[
+  {  
+    "id": "jubas",
+    "variant": "level_up",
+    "result": "juleon",
+    "consumeHeldItem": false,
+    "learnableMoves": [],
+    "requirements": [
+      {
+        "variant": "level",
+        "minLevel": 16
+      }
+    ]
+  }
+],
+
+ 
+  "baseScale": 1.0,
+  "hitbox": {
+    "width": 0.9,
+    "height": 1.4,
+    "fixed": false
+  },
+  "drops": {
+    "amount": "3",
+    "entries": [
+      {
+        "item": "minecraft:grassblock",
+        "quantityRange": "1-2",
+        "percentage": 50
+      }
+    ]
+  },
+  "behaviour": {
+    "moving": {
+      "canLook": true,
+      "fly": {
+        "canFly": false
+      },
+      "swim": {
+        "swimSpeed": 0.2,
+        "canSwimInWater": false,
+        "canBreatheUnderwater": false
+      }
+    }
+  }
+}
