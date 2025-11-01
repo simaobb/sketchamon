@@ -1,0 +1,89 @@
+{
+  "name": "vickry",
+  "nationalPokedexNumber":2002,
+  "pokedex": [
+  "cobblemon.species.vickry.desc1",
+  "cobblemon.species.vickry.desc2"
+  ],
+  "primaryType": "fire",
+"baseStats": {
+    "hp": 55,
+    "attack": 60,
+    "defence": 45,
+    "special_attack": 70,
+    "special_defence": 60,
+    "speed": 60
+  },
+  "catchRate": 10,
+  "maleRatio": 0.5,
+  "baseExperienceYield": 170,
+  "experienceGroup": "medium_fast",
+  "labels": ["custom"],
+    "moves": [
+    "egg:disable",
+    "5:tackle",
+    "5:ember",
+    "tm:swordsdance",
+    "16:firepunch"
+  ],
+ "abilities": [
+    "blaze",
+    "h:speedboost"
+  ],
+  "height": 9,
+  "weight": 60,
+  "shoulderMountable": true,
+  "eggCycles": 50,
+  "eggGroups": [
+    "Field"
+  ],
+  "baseFriendship": 35,
+  "evYield": {
+    "hp": 2,
+    "special_defence": 1
+  },
+  "evolutions":[
+  {  
+    "id": "vickry",
+    "variant": "level_up",
+    "result": "vicory",
+    "consumeHeldItem": false,
+    "learnableMoves": [],
+    "requirements": [
+      {
+        "variant": "level",
+        "minLevel": 16
+      }
+    ]
+  }
+],
+  "baseScale": 1.0,
+  "hitbox": {
+    "width": 0.9,
+    "height": 1.4,
+    "fixed": false
+  },
+  "drops": {
+    "amount": "3",
+    "entries": [
+      {
+        "item": "minecraft:blaze_rod",
+        "quantityRange": "1-2",
+        "percentage": 50
+      }
+    ]
+  },
+  "behaviour": {
+    "moving": {
+      "canLook": true,
+      "fly": {
+        "canFly": true
+      },
+      "swim": {
+        "swimSpeed": 0.2,
+        "canSwimInWater": false,
+        "canBreatheUnderwater": false
+      }
+    }
+  }
+}

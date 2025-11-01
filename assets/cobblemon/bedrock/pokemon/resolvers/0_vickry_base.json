@@ -1,0 +1,19 @@
+{
+  "species": "cobblemon:vickry",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:vickry",
+      "model": "cobblemon:vickry.geo",
+      "texture": "cobblemon:textures/pokemon/004_vickry/vickry.png",
+      "layers": []
+    },
+    {
+      "aspects": [ "shiny" ],
+      "texture": "cobblemon:textures/pokemon/004_vickry/vickry_shiny.png"
+    }
+   
+    
+  ]
+}
