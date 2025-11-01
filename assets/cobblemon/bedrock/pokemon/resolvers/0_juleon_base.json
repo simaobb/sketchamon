@@ -1,0 +1,19 @@
+{
+  "species": "cobblemon:juleon",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:juleon",
+      "model": "cobblemon:juleon.geo",
+      "texture": "cobblemon:textures/pokemon/002_juleon/juleon.png",
+      "layers": []
+    },
+    {
+      "aspects": [ "shiny" ],
+      "texture": "cobblemon:textures/pokemon/002_juleon/juleon_shiny.png"
+    }
+   
+    
+  ]
+}

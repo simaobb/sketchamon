@@ -1,0 +1,83 @@
+{
+  "name": "juleon",
+  "nationalPokedexNumber":2001,
+  "pokedex": [
+  "cobblemon.species.juleon.desc1",
+  "cobblemon.species.juleon.desc2"
+  ],
+  "primaryType": "grass",
+"baseStats": {
+    "hp": 80,
+    "attack": 70,
+    "defence": 80,
+    "special_attack": 95,
+    "special_defence": 60,
+    "speed": 60
+  },
+  "catchRate": 10,
+  "maleRatio": 0.5,
+  "baseExperienceYield": 160,
+  "experienceGroup": "medium_fast",
+  "labels": ["custom"],
+    "moves": [
+    "egg:disable",
+    "5:tackle",
+    "5:leafstorm",
+    "tm:calmmind",
+    "16:gigadrain",
+    "5:tackle",
+    "5:leafstorm",
+    "tm:calmmind",
+    "16:gigadrain",
+    "26:solarbeam",
+    "19:leechseed",
+    "35:poisonfang"
+  ],
+ "abilities": [
+    "overgrow",
+    "h:grassysurge"
+  ],
+  "height": 9,
+  "weight": 60,
+  "shoulderMountable": true,
+  "eggCycles": 50,
+  "eggGroups": [
+    "Field"
+  ],
+  "baseFriendship": 35,
+  "evYield": {
+    "attack": 2,
+    "special_attack": 1
+  },
+
+ 
+  "baseScale": 1.0,
+  "hitbox": {
+    "width": 0.9,
+    "height": 1.4,
+    "fixed": false
+  },
+  "drops": {
+    "amount": "4",
+    "entries": [
+      {
+        "item": "minecraft:grassblock",
+        "quantityRange": "3-4",
+        "percentage": 50
+      }
+    ]
+  },
+  "behaviour": {
+    "moving": {
+      "canLook": true,
+      "fly": {
+        "canFly": false
+      },
+      "swim": {
+        "swimSpeed": 0.2,
+        "canSwimInWater": false,
+        "canBreatheUnderwater": false
+      }
+    }
+  }
+}
