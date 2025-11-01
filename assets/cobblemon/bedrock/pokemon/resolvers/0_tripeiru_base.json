@@ -1,0 +1,19 @@
+{
+  "species": "cobblemon:tripeiru",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:tripeiru",
+      "model": "cobblemon:tripeiru.geo",
+      "texture": "cobblemon:textures/pokemon/007_tripeiru/tripeiru.png",
+      "layers": []
+    },
+    {
+      "aspects": [ "shiny" ],
+      "texture": "cobblemon:textures/pokemon/007_tripeiru/tripeiru_shiny.png"
+    }
+   
+    
+  ]
+}

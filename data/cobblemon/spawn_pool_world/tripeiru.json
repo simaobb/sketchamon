@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "tripeiru",
+      "pokemon": "tripeiru",
+      "type": "pokemon",
+      "presets": [],
+      "context": "surface",
+      "bucket": "rare",
+      "level": "1-15",
+      "weight": 10.0,
+      "condition": {
+        "canSeeSky": true,
+        "isDay": true,
+        "raining": true,
+        "biomes": [
+          "#minecraft:is_ocean",
+          "#cobblemon:is_ocean"
+        ]
+      }
+    }
+  ]
+}
